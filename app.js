@@ -11,8 +11,8 @@ console.log('Login Feature Branch Update');
 
 
  console.log("=== Base Application Initialized ===");
-  if (ENABLE\_EXPERIMENTAL\_FEATURE) 
-    { console.log("[FEATURE ENABLED] New Payment Gateway v2 Action Executed!");
+  if (ENABLE_EXPERIMENTAL_FEATURE) { 
+    console.log("[FEATURE ENABLED] New Payment Gateway v2 Action Executed!");
 
      }else { 
         console.log("[FEATURE DISABLED] Standard Stable Flow Executed."); 
