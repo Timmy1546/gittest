@@ -1,12 +1,3 @@
-console.log('DevOps Git Workflow');
-
-console.log('Main Branch Direct Conflict Update');
-
-console.log('Login Feature Branch Update');
- feature/login
-
- console.log ('Somthing is add')
-
 
 // Feature Flag configuration
 const ENABLE_EXPERIMENTAL_FEATURE = process.env.ENABLE_FEATURE === 'true';
